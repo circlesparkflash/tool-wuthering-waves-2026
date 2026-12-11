@@ -1,0 +1,5 @@
+# tool-wuthering-waves-2026 gems (build 3pwk-52aff8)
+source "https://rubygems.org"
+
+gem "rake"
+# weev-e1b1
