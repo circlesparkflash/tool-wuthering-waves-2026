@@ -1,0 +1,16 @@
+{
+  "build": "3pwk-52aff8",
+  "stack": [
+    "php",
+    "javascript",
+    "csharp",
+    "ruby"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 946,
+  "rev": "ksh8-f65b"
+}
