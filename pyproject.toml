@@ -1,0 +1,17 @@
+[project]
+name = "tool-wuthering-waves-2026"
+version = "0.3.0"
+description = "Sample preset printer for Wuthering Waves"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+tool-wuthering-waves-2026 = "tool_wuthering_waves_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# jfx6-8774
