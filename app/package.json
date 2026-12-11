@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolWutheringWaves2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "pyun-4b3e"
+}
